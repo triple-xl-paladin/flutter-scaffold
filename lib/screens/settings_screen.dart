@@ -177,7 +177,7 @@ You can find the full license text at: https://www.gnu.org/licenses/gpl-3.0.html
             leading: const Icon(Icons.color_lens),
             title: const Text('Theme'),
             subtitle: DropdownButtonFormField<String>(
-              value: currentThemeKey,
+              initialValue: currentThemeKey,
               decoration: const InputDecoration(
                 contentPadding: EdgeInsets.symmetric(horizontal: 12),
                 border: OutlineInputBorder(),

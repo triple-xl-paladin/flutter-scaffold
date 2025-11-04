@@ -24,7 +24,7 @@ class FeatureGridTile extends StatelessWidget {
   final IconData icon;
   final VoidCallback onTap;
 
-  const FeatureGridTile({required this.title, required this.icon, required this.onTap});
+  const FeatureGridTile({super.key,required this.title, required this.icon, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
